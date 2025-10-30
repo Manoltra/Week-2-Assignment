@@ -1,0 +1,6 @@
+2025-10-30 16:16:35.391 PDT [57071] LOG:  starting PostgreSQL 14.19 (Homebrew) on aarch64-apple-darwin23.6.0, compiled by Apple clang version 16.0.0 (clang-1600.0.26.6), 64-bit
+2025-10-30 16:16:35.393 PDT [57071] LOG:  listening on IPv6 address "::1", port 5432
+2025-10-30 16:16:35.393 PDT [57071] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-10-30 16:16:35.393 PDT [57071] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-10-30 16:16:35.395 PDT [57072] LOG:  database system was shut down at 2025-10-30 16:16:32 PDT
+2025-10-30 16:16:35.396 PDT [57071] LOG:  database system is ready to accept connections

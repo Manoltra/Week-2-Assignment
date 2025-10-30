@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "traianmanolescu",
+    "password": null,
+    "database": "assignment4_db",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "test": {
+    "username": "traianmanolescu",
+    "password": null,
+    "database": "assignment4_db_test",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "production": {
+    "username": "traianmanolescu",
+    "password": null,
+    "database": "assignment4_db_prod",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  }
+}
